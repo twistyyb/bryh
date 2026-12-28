@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Bryan Huang</title>
+  <meta name="description" content="Building physical AI. ECE and Physics at Berkeley.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="hands" role="group" aria-label="Deal me a hand">
+      <span>Deal me a hand</span>
+      <button data-hand="researcher">Researcher</button>
+      <button data-hand="recruiter">Recruiter</button>
+      <button data-hand="curious">Curious</button>
+    </div>
+    <button id="view" aria-pressed="false">List view</button>
+  </header>
+
+  <main id="table">
+    <article class="card portrait" data-id="me">
+      <img src="../bryan.jpg" alt="Bryan Huang" width="565" height="600">
+      <div class="who">
+      <h1>Bryan Huang</h1>
+      <p class="tagline">Building physical AI, ECE &amp; Physics at Berkeley</p>
+      <nav>
+        <a href="https://www.linkedin.com/in/bryan-t-huang">LinkedIn</a>
+        <a href="https://github.com/twistyyb">GitHub</a>
+        <a id="mail" href="#">Email</a>
+      </nav>
+      </div>
+    </article>
+  </main>
+
+  <div id="list"></div>
+
+  <footer class="piles">
+    <button id="pile" disabled><span><small>Discard</small><b id="top">empty</b><small id="gone"></small></span></button>
+    <p id="note">Hold a card to keep it on the table.</p>
+    <button id="deck" aria-label="Draw a card"><i></i><i></i><span><b>Draw</b><small id="left"></small></span></button>
+  </footer>
+  <p id="say" class="sr" aria-live="polite"></p>
+
+  <script src="app.js"></script>
+  <script src="../switch.js"></script>
+</body>
+</html>
